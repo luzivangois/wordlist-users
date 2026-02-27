@@ -1,0 +1,47 @@
+# Arquivos compilados / otimizados / DLLs
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Extensões em C
+*.so
+
+# Distribuição e empacotamento
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+
+# Logs de instaladores
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Relatórios de testes unitários e cobertura de código
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+
+# Ambientes Virtuais (Virtualenvs)
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDEs e Editores de Código
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Arquivos do Sistema Operacional
+.DS_Store
+Thumbs.db
